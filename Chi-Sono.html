@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorenzo Sapuppo - Chi sono?</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap');
+
+      :root {
+        /* Sfumature Ciano (70%) */
+        --cyan-bright: #00ffff;
+        --cyan-mid: #00a8cc;
+        --cyan-dark: #00334e; /* Il tuo 10% di colore base */
+        --cyan-glass: rgba(0, 255, 255, 0.1);
+        
+        /* Sfumature Arancio (20%) */
+        --orange-neon: #ff8c00;
+        --orange-soft: #ffa500;
+        --orange-glow: rgba(255, 140, 0, 0.4);
+      }
+
+      body {
+        background: radial-gradient(circle at center, var(--cyan-mid) 0%, var(--cyan-dark) 100%);
+        color: white;
+        font-family: 'Rajdhani', sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Header & Navigazione */
+      header {
+        background: rgba(0, 51, 78, 0.8);
+        backdrop-filter: blur(10px);
+        border-bottom: 3px solid var(--orange-neon);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      h1 {
+        font-family: 'Orbitron', sans-serif;
+        color: var(--cyan-bright);
+        text-shadow: 0 0 15px var(--cyan-bright);
+        margin-bottom: 5px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: var(--cyan-bright);
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+      }
+
+      nav a:hover {
+        color: var(--orange-neon);
+      }
+
+      /* Main Content */
+      main {
+        background: var(--cyan-glass);
+        margin: 20px auto;
+        padding: 40px;
+        border: 1px solid rgba(0, 255, 255, 0.2);
+        border-radius: 20px;
+        max-width: 90%;
+      }
+
+      h2 {
+        color: var(--orange-neon);
+        text-shadow: 2px 2px 0px var(--cyan-dark);
+      }
+      h3 {
+        color: var(--orange-neon);
+       text-shadow: 2px 2px 0px var(--cyan-dark);
+      }
+
+      /* Tabelle trasformate in Moduli Tech */
+      table[border="1"] {
+        border: none !important;
+        width: 100%;
+      }
+      /* Centra la tabella principale e rimuove i vincoli residui */
+      table {
+        margin-left: auto;
+        margin-right: auto;
+        border-collapse: separate;
+        text-align: center; /* Centra il testo e gli elementi inline dentro le celle */
+      }
+
+      /* Assicura che le tabelle "annidate" (quelle dentro i riquadri) siano centrate */
+      td table {
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      /* Centra il contenuto delle celle della tabella dei corsi */
+      table[border="1"] td {
+        vertical-align: middle;
+        text-align: center;
+      }
+
+      /* Sistema il posizionamento dei bottoni e dei link */
+      table[border="1"] td a, 
+      table[border="1"] td button {
+        display: inline-block;
+        margin: 10px auto;
+      }
+
+      /* Ogni "cella" della tua tabella diventa una card */
+      table[border="1"] > tbody > tr > td {
+        background: rgba(0, 168, 204, 0.2);
+        border: 2px solid var(--cyan-bright) !important;
+        border-radius: 15px;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      table[border="1"] > tbody > tr > td:hover {
+        background: rgba(255, 140, 0, 0.1);
+        border-color: var(--orange-neon) !important;
+        transform: scale(1.05);
+        box-shadow: 0 0 30px var(--cyan-mid);
+      }
+
+      /* Pulsanti stile "Cyber" */
+      button {
+        background: var(--orange-neon);
+        color: var(--cyan-dark);
+        border: none;
+        padding: 12px 25px;
+        font-family: 'Orbitron', sans-serif;
+        font-weight: bold;
+        border-radius: 5px;
+        cursor: pointer;
+        box-shadow: 0 4px 0px #cc7000;
+        transition: all 0.2s;
+      }
+
+      button:hover {
+        background: var(--cyan-bright);
+        color: var(--cyan-dark);
+        box-shadow: 0 0 20px var(--cyan-bright);
+        transform: translateY(-2px);
+      }
+
+      /* Separatori */
+      hr {
+        border: none;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, var(--orange-neon), transparent);
+      }
+
+      /* Footer spaziale */
+      footer {
+        background: var(--cyan-dark);
+        padding: 20px;
+        border-top: 2px solid var(--cyan-bright);
+      }
+
+      footer a {
+        color: var(--cyan-mid);
+      }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+        <h1 align="center">LORENZO SAPUPPO</h1>
+        <p align="center">Capo scout E/G a tempo indeterminato</p>
+        <table align="center" cellpadding="10">
+          <tr>
+            <td><p align="center"><a href="./Index.html"><img src="./assets/home.png" width="25" /><br>Home</p></td>
+            <td><p align="center"><a href="./Chi-Sono.html"><img src="./assets/manager.png" width="25" /><br>Chi sono?</a></p></td>
+            <td><p align="center"><a href="./Portafolio.html"><img src="./assets/cv.png" width="25" /><br>Portafolio</a></p></td>
+            <td><p align="center"><a href="./Contattami.html"><img src="./assets/phone.png" width="25" /><br>Contattami</a></p></td>
+          </tr>
+        </table><hr>
+      </nav>
+    </header>
+    <main>
+        <h2 align="center">Mi presento</h2>
+        <p align="center"> Mi chiamo Lorenzo Sapuppo; ho 23 anni e sono nato nella bellissima Catania. Fin dagli 8 anni sono entrato nella famiglia scout che al di là delle bellissime esperienze mi ha permesso di approciarmi alla vita con il metodo scout cioè:  ideazione, progettazione, realizzazione e verifica, skill fondamentali per crescere e aggioranrsi perennemente con l'avanzare del tempo </p><hr>
+        <h2 align="center">La mia formazione</h2>
+        <div align="center"><b>Dipolma di II grado</b><br>G.B. Vaccarini </div>
+        <div align="center"><b>Laureando in ingegneria informatica</b><br>Pegaso/Uinimercatorum</div><hr>
+        
+        <table align="center" border="0" cellpadding="" cellspacing="5">
+            <thead>
+                <caption align="center"><h2>I miei Hobby</h2></caption>                
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2">
+                        <img src="./assets/StemmaAgesci.png" width="100" />
+                    </td>
+                    <td>
+                        <h3 align="center">Gli scout</h3>
+                    </td>
+                    <td rowspan="2">
+                        <img src="./assets/StemmaAgesci.png" width="100" />
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p align="center">Scout fin dagli 8 anni sono il contenitore dei miei ricordi più belli</p>
+                    </td>
+                    
+                </tr>
+                <tr>
+                    <td rowspan="2">
+                        <img src="./assets/Bricolage.png" width="100" />
+                    </td>
+                    <td>
+                        <h3 align="center">Il Fai da te</h3>
+                    </td>
+                    <td rowspan="2">
+                        <img src="./assets/Bricolage.png" width="100" />
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p align="center">Ho buone capacità nel creare oggetti o strumenti con materiali riciclati e questo tiene la mia mente libera e rilassata</p>
+                    </td>
+                    
+                </tr>
+                <tr>
+                    <td rowspan="2">
+                        <img src="./assets/Outdoor.png" width="100" />
+                    </td>
+                    <td>
+                        <h3 align="center">L'outdoor</h3>
+                    </td>
+                    <td rowspan="2">
+                        <img src="./assets/Outdoor.png" width="100" />
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p align="center">l'outdoor mi permette di connettermi con la natura e di riuscire a mettere alla prova le mie capacità di sopravvivenza e di adattamento</p>
+                    </td>
+                    
+                </tr>
+            </tbody>
+        </table><hr>    
+    </main>
+    <footer>
+      <p align="center">&copy; 2026 Lorenzo Sapuppo.</p>
+      <p align="center">
+      <table align="center" cellpadding="10">
+          <tr>
+            <td><p align="center"><a href="./Index.html"><img src="./assets/home.png" width="25" /><br>Home</p></td>
+            <td><p align="center"><a href="./Chi-Sono.html"><img src="./assets/manager.png" width="25" /><br>Chi sono?</a></p></td>
+            <td><p align="center"><a href="./Portafolio.html"><img src="./assets/cv.png" width="25" /><br>Portafolio</a></p></td>
+            <td><p align="center"><a href="./Contattami.html"><img src="./assets/phone.png" width="25" /><br>Contattami</a></p></td>
+          </tr>
+        </table>
+    </footer>  
+</body>
+</html>
