@@ -5,7 +5,7 @@
 /* Sfumature Ciano (70%) */
 --cyan-bright: #00ffff;
 --cyan-mid: #00a8cc;
---cyan-dark: #00334e; /* Il tuo 10% di colore base */
+--cyan-dark: #00334e;
 --cyan-glass: rgba(0, 255, 255, 0.1);
 
 /* Sfumature Arancio (20%) */
@@ -70,7 +70,7 @@ text-shadow: 2px 2px 0px var(--cyan-dark);
 
 /* Tabelle trasformate in Moduli Tech */
 table[border="1"] {
-border: none !important;
+border: none;
 width: 100%;
 }
 /* Centra la tabella principale e rimuove i vincoli residui */
@@ -78,10 +78,10 @@ table {
 margin-left: auto;
 margin-right: auto;
 border-collapse: separate;
-text-align: center; /* Centra il testo e gli elementi inline dentro le celle */
+text-align: center;
 }
 
-/* Assicura che le tabelle "annidate" (quelle dentro i riquadri) siano centrate */
+/* Assicura che le tabelle "annidate" siano centrate */
 td table {
 width: 100%;
 margin: 0 auto;
